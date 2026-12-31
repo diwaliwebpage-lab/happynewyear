@@ -1,744 +1,193 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>✨ शुभ नव वर्ष 2027 ✨</title>
-
-  <!-- WHATSAPP THUMBNAIL SETTINGS -->
-  <meta property="og:title" content="आपके लिए नव वर्ष 2027 का सरप्राइज गिफ्ट! 🎁" />
-  <meta property="og:description" content="जल्दी से इस लिंक को ओपन करके अपना सीक्रेट गिफ्ट देखें..." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://i.ibb.co/4wWqmQR3/IMG-20261231-141931-ezgif-com-compress-jpg.jpg" />
-  <!-- END WHATSAPP THUMBNAIL SETTINGS -->
-
-  <!-- Lightweight image preloads (no heavy GIFs for instant mobile load) -->
-  <link rel="preload" as="image" href="https://i.ibb.co/Y7J5FwcN/file-000000006c749212bd5cf4a7af0c9520-removebg.png">
-  <link rel="preload" as="image" href="https://i.ibb.co/vvK5GgJ1/file-00000000f3e892119002872b973e6c50-removebg.png">
-  <link rel="preload" as="image" href="https://i.ibb.co/Qjffqtwq/file-000000002bc892118790b4712586f711.png">
-  <link rel="preload" as="image" href="https://i.ibb.co/VWLntLJb/file-00000000af548211bd75b445daf5fcc9-removebg-preview-removebg.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Noto+Sans+Devanagari:wght@500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --gold: #ffd700;
-      --gold-light: #ffef99;
-      --orange: #ff8c00;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      user-select: none;
-      -webkit-user-select: none;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    html, body {
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      position: fixed;
-      top: 0;
-      left: 0;
-      background: #04071a;
-      font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
-      color: #fff;
-    }
-
-    /* Layer 1: Fast GPU-accelerated Animated RGB Gradient Background */
-    #rgb-bg {
-      position: fixed;
-      top: 0; right: 0; bottom: 0; left: 0;
-      z-index: 0;
-      background: linear-gradient(125deg, #1b0042, #ff006e, #3a0ca3, #00b4d8, #7209b7, #f72585, #0a0b2e);
-      background-size: 360% 360%;
-      animation: rgbFlow 12s ease infinite;
-      pointer-events: none;
-    }
-
-    @keyframes rgbFlow {
-      0%   { background-position: 0% 50%; }
-      25%  { background-position: 50% 100%; }
-      50%  { background-position: 100% 50%; }
-      75%  { background-position: 50% 0%; }
-      100% { background-position: 0% 50%; }
-    }
-
-    /* Layer 2: Soft Floating RGB Glow Orbs (pure CSS, zero GIFs) */
-    .rgb-orb {
-      position: fixed;
-      border-radius: 50%;
-      filter: blur(55px);
-      opacity: 0.45;
-      z-index: 1;
-      pointer-events: none;
-      will-change: transform;
-    }
-
-    .orb-1 {
-      width: 240px;
-      height: 240px;
-      top: -40px;
-      left: -60px;
-      background: #ff0080;
-      animation: orbFloat1 9s ease-in-out infinite alternate;
-    }
-
-    .orb-2 {
-      width: 260px;
-      height: 260px;
-      bottom: 80px;
-      right: -70px;
-      background: #00e5ff;
-      animation: orbFloat2 11s ease-in-out infinite alternate;
-    }
-
-    .orb-3 {
-      width: 200px;
-      height: 200px;
-      top: 38%;
-      left: 28%;
-      background: #ffd700;
-      opacity: 0.24;
-      animation: orbFloat3 8s ease-in-out infinite alternate;
-    }
-
-    @keyframes orbFloat1 {
-      0%   { transform: translate3d(0, 0, 0) scale(1); }
-      100% { transform: translate3d(90px, 110px, 0) scale(1.22); }
-    }
-
-    @keyframes orbFloat2 {
-      0%   { transform: translate3d(0, 0, 0) scale(1); }
-      100% { transform: translate3d(-95px, -120px, 0) scale(1.18); }
-    }
-
-    @keyframes orbFloat3 {
-      0%   { transform: translate3d(-30px, 20px, 0) scale(0.9); }
-      100% { transform: translate3d(35px, -40px, 0) scale(1.25); }
-    }
-
-    /* Layer 3: Subtle dark vignette so golden text & buttons stay crystal clear */
-    #bg-overlay {
-      position: fixed;
-      top: 0; right: 0; bottom: 0; left: 0;
-      z-index: 2;
-      pointer-events: none;
-      background: radial-gradient(circle at 50% 42%, rgba(8, 5, 24, 0.22) 0%, rgba(2, 2, 14, 0.62) 100%);
-    }
-
-    /* Layer 4: Slow-falling golden stars / confetti */
-    #sparkles {
-      position: fixed;
-      top: 0; right: 0; bottom: 0; left: 0;
-      z-index: 3;
-      overflow: hidden;
-      pointer-events: none;
-    }
-
-    .sparkle-item {
-      position: absolute;
-      top: -10vh;
-      line-height: 1;
-      opacity: 0.85;
-      filter: drop-shadow(0 0 6px rgba(255, 215, 0, 0.7));
-      animation: fallSlow linear infinite;
-      will-change: transform;
-    }
-
-    @keyframes fallSlow {
-      0%   { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0; }
-      10%  { opacity: 0.9; }
-      30%  { transform: translate3d(var(--sway), 30vh, 0) rotate(calc(var(--spin) * 0.3)); }
-      65%  { transform: translate3d(calc(var(--sway) * -1), 65vh, 0) rotate(calc(var(--spin) * 0.65)); opacity: 0.85; }
-      100% { transform: translate3d(0, 118vh, 0) rotate(var(--spin)); opacity: 0; }
-    }
-
-    /* Layer 5: Interactive fireworks canvas */
-    #fireworks-canvas {
-      position: fixed;
-      top: 0; left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 4;
-      pointer-events: none;
-    }
-
-    /* Layer 6: Main Celebration Screen (64px bottom reserve for Adsterra) */
-    #celebration-screen {
-      position: relative;
-      z-index: 10;
-      width: 100%;
-      height: 100%;
-      max-width: 480px;
-      margin: 0 auto;
-      padding: 6px 12px 64px 12px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      align-items: center;
-      pointer-events: none;
-    }
-
-    /* ===== TOP HERO (Happy New Year ribbon + Compact Clock / Transparent Reveal) ===== */
-    .top-hero-section {
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      flex-shrink: 0;
-    }
-
-    .top-banner-wrap {
-      width: 100%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      margin-bottom: 4px;
-    }
-
-    .top-banner-img {
-      display: block;
-      width: auto;
-      max-width: 90%;
-      height: 68px;
-      object-fit: contain;
-      filter: drop-shadow(0 0 12px rgba(255, 200, 0, 0.55));
-      animation: bannerFloat 3s ease-in-out infinite;
-    }
-
-    @keyframes bannerFloat {
-      0%, 100% { transform: translateY(0) scale(1); }
-      50%      { transform: translateY(-2px) scale(1.02); }
-    }
-
-    /* Compact Clock Box (dark box during 5s countdown) */
-    .main-image-card {
-      position: relative;
-      width: 278px;
-      max-width: 86%;
-      height: 152px;
-      flex-shrink: 0;
-      border-radius: 16px;
-      padding: 3px;
-      background: linear-gradient(135deg, #fff099 0%, #ffb700 35%, #ff5e00 65%, #ffd700 100%);
-      box-shadow:
-        0 0 22px rgba(255, 200, 0, 0.42),
-        0 10px 26px rgba(0, 0, 0, 0.6);
-      animation: framePulse 3s ease-in-out infinite;
-      transition: background 0.5s ease, box-shadow 0.5s ease, padding 0.4s ease;
-    }
-
-    /* After 5 seconds: NO dark box, NO border, NO background! Transparent PNG floats cleanly */
-    .main-image-card.celebrating {
-      padding: 0;
-      background: transparent;
-      box-shadow: none;
-      animation: none;
-    }
-
-    @keyframes framePulse {
-      0%, 100% {
-        box-shadow: 0 0 18px rgba(255, 200, 0, 0.36), 0 8px 24px rgba(0, 0, 0, 0.55);
-      }
-      50% {
-        box-shadow: 0 0 30px rgba(255, 215, 0, 0.66), 0 10px 28px rgba(0, 0, 0, 0.62);
-      }
-    }
-
-    .main-image-inner {
-      position: relative;
-      width: 100%;
-      height: 100%;
-      border-radius: 13px;
-      overflow: hidden;
-      background: radial-gradient(circle at 50% 42%, #1d2261 0%, #090c29 68%, #040514 100%);
-      transition: background 0.5s ease;
-    }
-
-    .main-image-card.celebrating .main-image-inner {
-      background: transparent;
-      overflow: visible;
-    }
-
-    /* Compact 5-second clock INSIDE the dark box */
-    #countdown-inside {
-      position: absolute;
-      top: 0; right: 0; bottom: 0; left: 0;
-      padding: 8px 10px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: space-between;
-      transition: opacity 0.45s ease, transform 0.45s ease;
-    }
-
-    #countdown-inside.hidden {
-      opacity: 0;
-      transform: scale(0.9);
-      pointer-events: none;
-    }
-
-    .clock-top-row {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .analog-mini {
-      width: 56px;
-      height: 56px;
-      flex-shrink: 0;
-      margin-right: 10px;
-    }
-
-    .analog-svg {
-      width: 100%;
-      height: 100%;
-      display: block;
-      filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.55));
-    }
-
-    .year-block {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      text-align: left;
-    }
-
-    .year-emblem {
-      font-family: 'Cinzel', 'Poppins', serif;
-      font-size: 30px;
-      font-weight: 900;
-      line-height: 1;
-      letter-spacing: 1.5px;
-      color: #ffd700;
-      background: linear-gradient(180deg, #fffbe0 0%, #ffd700 50%, #d48900 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 3px 10px rgba(255, 195, 0, 0.45));
-      animation: goldShimmer 3s ease-in-out infinite;
-    }
-
-    .year-sub {
-      margin-top: 2px;
-      font-size: 10.5px;
-      font-weight: 700;
-      color: #ffe885;
-      text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
-    }
-
-    @keyframes goldShimmer {
-      0%, 100% { filter: drop-shadow(0 3px 10px rgba(255, 195, 0, 0.4)) brightness(1); }
-      50%      { filter: drop-shadow(0 3px 16px rgba(255, 215, 0, 0.85)) brightness(1.16); }
-    }
-
-    .clock-grid {
-      width: 100%;
-      display: flex;
-      justify-content: space-between;
-    }
-
-    .time-box {
-      flex: 1;
-      margin: 0 3px;
-      padding: 4px 2px 3px;
-      border-radius: 8px;
-      background: linear-gradient(180deg, rgba(255, 215, 0, 0.16) 0%, rgba(10, 14, 42, 0.88) 100%);
-      border: 1px solid rgba(255, 215, 0, 0.44);
-      text-align: center;
-    }
-
-    .time-val {
-      display: block;
-      font-family: 'Poppins', sans-serif;
-      font-size: 18px;
-      font-weight: 800;
-      line-height: 1.05;
-      color: #fffdf0;
-      text-shadow: 0 0 8px rgba(255, 215, 0, 0.65);
-      transition: transform 0.18s ease;
-    }
-
-    .time-val.tick {
-      transform: scale(1.16);
-      color: var(--gold);
-    }
-
-    .time-label {
-      display: block;
-      margin-top: 1px;
-      font-size: 9.5px;
-      font-weight: 600;
-      color: rgba(255, 235, 145, 0.92);
-    }
-
-    /* Happy New Year transparent PNG revealed after 5 seconds (NO background box!) */
-    #newyear-reveal-img {
-      position: absolute;
-      top: 0; left: 0;
-      width: 100%;
-      height: 100%;
-      padding: 0;
-      object-fit: contain;
-      object-position: center;
-      opacity: 0;
-      transform: scale(0.72);
-      filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.8));
-      transition: opacity 0.6s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    #newyear-reveal-img.active {
-      opacity: 1;
-      transform: scale(1.06);
-      animation: revealFloat 3s ease-in-out infinite 0.7s;
-    }
-
-    @keyframes revealFloat {
-      0%, 100% { transform: scale(1.06) translateY(0); }
-      50%      { transform: scale(1.1) translateY(-3px); }
-    }
-
-    /* ===== BOTTOM STACK (BIGGER Meesho Shopping & WhatsApp buttons!) ===== */
-    .bottom-stack {
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      flex-shrink: 0;
-      pointer-events: auto;
-    }
-
-    .greeting-box {
-      width: 100%;
-      padding: 6px 10px;
-      margin-bottom: 6px;
-      border-radius: 12px;
-      background: rgba(6, 10, 32, 0.76);
-      border: 1.5px solid var(--gold);
-      text-align: center;
-      box-shadow: 0 0 12px rgba(255, 215, 0, 0.25);
-    }
-
-    .greeting-text {
-      font-size: 15px;
-      line-height: 1.32;
-      font-weight: 700;
-      color: #fffdf5;
-      word-wrap: break-word;
-    }
-
-    #display-name {
-      display: inline-block;
-      font-weight: 800;
-      color: var(--gold);
-      text-shadow: 0 0 10px rgba(255, 215, 0, 0.75);
-      animation: nameGlow 2.6s ease-in-out infinite;
-    }
-
-    @keyframes nameGlow {
-      0%, 100% { color: #ffd700; text-shadow: 0 0 8px rgba(255, 215, 0, 0.6); }
-      50%      { color: #fff7bd; text-shadow: 0 0 16px rgba(255, 215, 0, 0.95); }
-    }
-
-    .controls-section {
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      background: rgba(6, 10, 32, 0.76);
-      padding: 8px 10px;
-      border-radius: 12px;
-      border: 1.5px solid var(--gold);
-      box-shadow: 0 0 12px rgba(255, 215, 0, 0.24);
-    }
-
-    .neon-input {
-      width: 100%;
-      background: rgba(18, 8, 30, 0.9);
-      color: #ffe885;
-      border: 1.5px solid var(--orange);
-      border-radius: 8px;
-      padding: 7px 10px;
-      margin-bottom: 6px;
-      font-size: 16px;
-      font-weight: 700;
-      text-align: center;
-      outline: none;
-      user-select: text;
-      -webkit-user-select: text;
-      caret-color: #ffffff;
-      font-family: inherit;
-    }
-
-    .neon-input::placeholder {
-      color: rgba(255, 232, 165, 0.72);
-      font-weight: 500;
-    }
-
-    .neon-input:focus {
-      border-color: var(--gold);
-      box-shadow: 0 0 10px rgba(255, 215, 0, 0.65);
-    }
-
-    /* Bigger Meesho Shopping button (opens the 8-category Meesho Store!) */
-    .gift-img-btn {
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      margin-bottom: 6px;
-      overflow: hidden;
-      border-radius: 14px;
-      border: none;
-      background: none;
-      cursor: pointer;
-      text-decoration: none;
-    }
-
-    .gift-img-btn img {
-      display: block;
-      width: auto;
-      max-width: 96%;
-      height: 82px;
-      object-fit: contain;
-      pointer-events: none;
-    }
-
-    .gift-img-btn .shine {
-      position: absolute;
-      top: 0;
-      left: -60%;
-      width: 40%;
-      height: 100%;
-      background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0.52) 50%, transparent 100%);
-      transform: skewX(-20deg);
-      animation: shineSweep 3.2s infinite ease-in-out;
-      pointer-events: none;
-    }
-
-    @keyframes shineSweep {
-      0%, 55% { left: -60%; }
-      100%    { left: 130%; }
-    }
-
-    .gift-img-btn.flash img {
-      animation: tapFlash 0.35s ease-out;
-    }
-
-    @keyframes tapFlash {
-      0%   { filter: brightness(1);   transform: scale(1); }
-      40%  { filter: brightness(2.0); transform: scale(1.05); }
-      100% { filter: brightness(1);   transform: scale(1); }
-    }
-
-    /* Bigger WhatsApp button */
-    .wa-img-btn {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      text-decoration: none;
-    }
-
-    .wa-wrap {
-      position: relative;
-      display: inline-block;
-      max-width: 96%;
-      line-height: 0;
-    }
-
-    .wa-wrap img {
-      display: block;
-      width: auto;
-      max-width: 100%;
-      height: 68px;
-      object-fit: contain;
-      pointer-events: none;
-      animation: waGlow 3s infinite ease-in-out, waBounce 2.8s infinite ease-in-out;
-    }
-
-    @keyframes waGlow {
-      0%, 100% { filter: drop-shadow(0 0 3px rgba(37, 211, 102, 0.32)); }
-      50%      { filter: drop-shadow(0 0 12px rgba(37, 211, 102, 0.88)); }
-    }
-
-    @keyframes waBounce {
-      0%, 100% { transform: translateY(0) scale(1); }
-      50%      { transform: translateY(-2px) scale(1.025); }
-    }
-
-    .wa-clip {
-      position: absolute;
-      top: 0; right: 0; bottom: 0; left: 0;
-      overflow: hidden;
-      border-radius: 40px;
-      pointer-events: none;
-    }
-
-    .wa-clip .wa-shine {
-      position: absolute;
-      top: 0;
-      left: -60%;
-      width: 35%;
-      height: 100%;
-      background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0.3) 50%, transparent 100%);
-      transform: skewX(-20deg);
-      animation: waShine 3s infinite ease-in-out;
-    }
-
-    @keyframes waShine {
-      0%, 60% { left: -60%; }
-      100%    { left: 130%; }
-    }
-
-    .wa-ripple {
-      position: absolute;
-      border-radius: 50%;
-      width: 20px;
-      height: 20px;
-      margin: -10px 0 0 -10px;
-      background: rgba(255, 255, 255, 0.55);
-      transform: scale(0);
-      animation: waRipple 0.6s ease-out forwards;
-      pointer-events: none;
-    }
-
-    @keyframes waRipple {
-      to { transform: scale(18); opacity: 0; }
-    }
-
-    /* Fixed Bottom Adsterra Slot */
-    .adsterra-bottom-slot {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 60px;
-      text-align: center;
-      z-index: 90;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    /* ===== MEESHO NEW YEAR 2027 FULL-SCREEN STORE OVERLAY ===== */
-    #meesho-store {
-      position: fixed;
-      top: 0; right: 0; bottom: 0; left: 0;
-      z-index: 200;
-      background: radial-gradient(circle at 50% 10%, #4b1068 0%, #230638 48%, #0e021b 100%);
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-      opacity: 0;
-      visibility: hidden;
-      transform: translateY(24px);
-      transition: opacity 0.32s ease, transform 0.32s ease, visibility 0.32s ease;
-    }
-
-    #meesho-store.open {
-      opacity: 1;
-      visibility: visible;
-      transform: translateY(0);
-    }
-
-    .store-inner {
-      width: 100%;
-      max-width: 480px;
-      margin: 0 auto;
-      padding: 10px 10px 76px 10px;
-    }
-
-    .store-topbar {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 8px 10px;
-      margin: -10px -10px 10px -10px;
-      background: rgba(24, 5, 40, 0.92);
-      border-bottom: 1.5px solid rgba(255, 215, 0, 0.45);
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
-    }
-
-    .store-back-btn {
-      border: 1.5px solid rgba(255, 215, 0, 0.72);
-      background: rgba(110, 20, 130, 0.75);
-      color: #fff6c2;
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 700;
-      padding: 6px 12px;
-      border-radius: 30px;
-      cursor: pointer;
-    }
-
-    .store-top-title {
-      font-size: 15px;
-      font-weight: 800;
-      color: #ffd700;
-      text-shadow: 0 0 10px rgba(255, 200, 0, 0.55);
-    }
-
-    .store-top-spacer {
-      width: 58px;
-    }
-
-    .store-hero-banner {
-      width: 100%;
-      margin-bottom: 12px;
-      border-radius: 14px;
-      overflow: hidden;
-      border: 2px solid #ffd700;
-      box-shadow: 0 0 20px rgba(255, 180, 0, 0.4);
-      background: #1a042b;
-    }
-
-    .store-hero-banner img {
-      display: block;
-      width: 100%;
-      height: auto;
-      object-fit: cover;
-    }
-
-    .store-section-label {
-      text-align: center;
-      font-size: 13px;
-      font-weight: 700;
-      color: #ffe885;
-      margin-bottom: 10px;
-      text-shadow: 0 0 8px rgba(255, 215, 0, 0.45);
-    }
-
-    /* 2-column × 4-row grid (HopWeb-safe flexbox wrap!) */
-    .store-grid {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      width: 100%;
-    }
-
-    .cat-card {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      width: 48.6%;
-      margin-bottom: 12px;
-      border-radius: 14px;
-      overflow: hidden;
-      text-decoration: none;
-      background: linear-gradient(180deg, #3b0d54 0%, #1c042c 100%);
-      border: 2px solid #ffd700;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55), 0 0 12px rgba(255, 180, 0, 0.28);
-      transition: transform 0.16s ease;
-    }
-
-  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>शुभ नव वर्ष 2027</title>
+<meta property="og:title" content="आपके लिए नव वर्ष 2027 का सरप्राइज गिफ्ट! 🎁">
+<meta property="og:description" content="जल्दी से ओपन करके देखें...">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://i.ibb.co/4wWqmQR3/IMG-20261231-141931-ezgif-com-compress-jpg.jpg">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;font-family:system-ui,-apple-system,sans-serif;color:#fff;overflow:hidden;
+background:linear-gradient(125deg,#18003c,#ff006e,#2b0a7d,#00b4d8,#560bad,#10002b);
+background-size:300% 300%;animation:rgb 10s ease infinite}
+@keyframes rgb{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+.wrap{height:100%;max-width:440px;margin:0 auto;padding:8px 12px 60px;display:flex;flex-direction:column;justify-content:space-between;align-items:center}
+.top-img{max-width:92%;height:64px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(255,215,0,.6));animation:flt 3s ease-in-out infinite}
+@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.clock-box{width:280px;max-width:90%;padding:10px;border-radius:16px;text-align:center;
+background:rgba(6,8,30,.82);border:2px solid #ffd700;box-shadow:0 0 18px rgba(255,215,0,.38)}
+.clock-box.done{background:transparent;border:none;box-shadow:none;padding:0}
+.yr{font-size:30px;font-weight:900;letter-spacing:2px;color:#ffd700;text-shadow:0 0 12px rgba(255,200,0,.7)}
+.sub{font-size:11px;color:#ffe885;margin:1px 0 7px}
+.row{display:flex;justify-content:space-between}
+.tbox{flex:1;margin:0 3px;padding:5px 2px;border-radius:10px;background:rgba(255,215,0,.14);border:1px solid rgba(255,215,0,.45)}
+.tval{display:block;font-size:19px;font-weight:800;color:#fff}
+.tlbl{font-size:10px;color:#ffe885}
+#reveal{display:none;max-width:95%;height:142px;margin:0 auto;object-fit:contain;filter:drop-shadow(0 0 16px rgba(255,215,0,.75));animation:flt 3s ease-in-out infinite}
+.done #cd{display:none}
+.done #reveal{display:block}
+.bottom{width:100%}
+.wish{padding:7px 10px;margin-bottom:7px;border-radius:12px;text-align:center;font-size:14.5px;font-weight:700;line-height:1.35;
+background:rgba(6,8,30,.8);border:1.5px solid #ffd700}
+#dname{color:#ffd700;font-weight:900}
+.ctrl{padding:9px;border-radius:12px;background:rgba(6,8,30,.8);border:1.5px solid #ffd700;text-align:center}
+input{width:100%;padding:8px 10px;margin-bottom:8px;border-radius:8px;border:1.5px solid #ff9d00;
+background:#160828;color:#ffe885;font-size:16px;font-weight:700;text-align:center;outline:none}
+input::placeholder{color:rgba(255,232,165,.7)}
+.shop-btn{display:block;width:100%;margin-bottom:7px;background:none;border:none;cursor:pointer}
+.shop-btn img{max-width:96%;height:74px;object-fit:contain;display:block;margin:0 auto}
+.wa{display:inline-block;max-width:95%;text-decoration:none}
+.wa img{height:62px;max-width:100%;object-fit:contain;display:block;animation:pls 2.2s ease-in-out infinite}
+@keyframes pls{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+.ad{position:fixed;bottom:0;left:0;width:100%;height:56px;display:flex;justify-content:center;align-items:center;z-index:50}
+/* Meesho Store Overlay */
+#store{position:fixed;top:0;right:0;bottom:0;left:0;z-index:200;display:none;overflow-y:auto;-webkit-overflow-scrolling:touch;
+background:linear-gradient(180deg,#3d0b58 0%,#1d042e 60%,#0c0216 100%);padding:0 10px 70px}
+#store.open{display:block}
+.sin{max-width:440px;margin:0 auto}
+.sbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;
+padding:9px 10px;margin:0 -10px 10px;background:rgba(20,4,34,.95);border-bottom:1.5px solid #ffd700}
+.sback{padding:5px 12px;border-radius:20px;border:1.5px solid #ffd700;background:#5c1275;color:#fff;font-weight:700;font-size:13px;cursor:pointer}
+.stitle{font-size:15px;font-weight:800;color:#ffd700}
+.shero{width:100%;border-radius:12px;border:2px solid #ffd700;margin-bottom:10px;display:block}
+.grid{display:flex;flex-wrap:wrap;justify-content:space-between}
+.card{position:relative;width:48.6%;margin-bottom:10px;border-radius:12px;overflow:hidden;text-decoration:none;
+background:#240636;border:1.5px solid #ffd700;text-align:center}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.bdg{position:absolute;top:5px;left:5px;padding:2px 6px;border-radius:12px;font-size:9.5px;font-weight:800;
+color:#fff;background:linear-gradient(135deg,#ff006e,#ff5e00)}
+.cn{padding:5px 4px 3px;font-size:12.5px;font-weight:800;color:#fff;line-height:1.2}
+.cta{display:inline-block;width:90%;margin:2px 0 7px;padding:4px 6px;border-radius:18px;font-size:11.5px;font-weight:800;
+color:#240d00;background:linear-gradient(135deg,#fff099,#ffd700,#ff9d00)}
+.sl-btn{display:block;width:100%;margin:2px 0 10px;padding:10px;border-radius:12px;text-align:center;text-decoration:none;
+font-size:14px;font-weight:800;color:#fff;border:1.5px solid #ffe885;background:linear-gradient(135deg,#ff006e,#ff5e00,#ffb700)}
+.nwrap{margin-bottom:10px;padding:6px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,215,0,.3);text-align:center}
+.nlbl{font-size:9.5px;color:rgba(255,232,165,.7);margin-bottom:4px;text-transform:uppercase}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="top-img" src="https://i.ibb.co/Y7J5FwcN/file-000000006c749212bd5cf4a7af0c9520-removebg.png" alt="Happy New Year 2027">
+
+  <div id="box" class="clock-box">
+    <div id="cd">
+      <div class="yr">2027</div>
+      <div class="sub">✨ आने ही वाला है ✨</div>
+      <div class="row">
+        <div class="tbox"><span id="d" class="tval">00</span><span class="tlbl">दिन</span></div>
+        <div class="tbox"><span id="h" class="tval">00</span><span class="tlbl">घंटे</span></div>
+        <div class="tbox"><span id="m" class="tval">00</span><span class="tlbl">मिनट</span></div>
+        <div class="tbox"><span id="s" class="tval">00</span><span class="tlbl">सेकंड</span></div>
+      </div>
+    </div>
+    <img id="reveal" loading="lazy" src="https://i.ibb.co/vvK5GgJ1/file-00000000f3e892119002872b973e6c50-removebg.png" alt="Happy New Year 2027">
+  </div>
+
+  <div class="bottom">
+    <div class="wish"><span id="dname">आपका नाम</span> की ओर से:<br>आपको नव वर्ष 2027 की हार्दिक शुभकामनाएं! ❤️</div>
+    <div class="ctrl">
+      <input id="inp" type="text" maxlength="40" placeholder="यहाँ अपना नाम लिखें" autocomplete="off">
+      <button id="shopBtn" class="shop-btn" type="button" aria-label="Meesho Shopping Offers">
+        <img src="https://i.ibb.co/Qjffqtwq/file-000000002bc892118790b4712586f711.png" alt="Meesho Shop Now">
+      </button>
+      <a id="wa" class="wa" href="#" target="_top"><img src="https://i.ibb.co/VWLntLJb/file-00000000af548211bd75b445daf5fcc9-removebg-preview-removebg.png" alt="WhatsApp पर शेयर करें"></a>
+    </div>
+  </div>
+</div>
+
+<!-- Lightweight Lazy-Loaded Meesho Store Overlay -->
+<div id="store">
+  <div class="sin">
+    <div class="sbar">
+      <button id="sback" class="sback" type="button">← वापस</button>
+      <span class="stitle">Meesho 2027 Deals</span>
+      <span style="width:52px"></span>
+    </div>
+    <img class="shero" loading="lazy" src="https://i.ibb.co/Zkf4Fnc/file-00000000dad8921185b18c2a4d5cb7e3-1.png" alt="Meesho Sale Upto 70% Off">
+    <div class="grid">
+      <a class="card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=1080338720&ext_id=hv7eow&utm_source=youtube_long_form_collection">
+        <span class="bdg">❄️ Winter</span><img loading="lazy" src="https://i.ibb.co/xq4FJVLF/file-00000000174c92118a3345e4b4b30fc7-1.png" alt="Men Winter"><div class="cn">Men Winter Collection</div><span class="cta">Shop Now ›</span>
+      </a>
+      <a class="card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=454954423&ext_id=7iv92v&utm_source=youtube_long_form_collection">
+        <span class="bdg">❄️ Winter</span><img loading="lazy" src="https://i.ibb.co/tMdmgGcY/file-000000009cbc921197bcd74c64104741-1.png" alt="Women Winter"><div class="cn">Women Winter Collection</div><span class="cta">Shop Now ›</span>
+      </a>
+      <a class="card" target="_blank" rel="noopener noreferrer" href="https://affiliate.meesho.com/collection/MTk4NTQ4MzE6Ojo6Ojpub3JtYWw=">
+        <img loading="lazy" src="https://i.ibb.co/Ngjg1pRk/file-00000000c308920883c404e03d9f4750-1.png" alt="Men Wear"><div class="cn">Men Wear</div><span class="cta">Shop Now ›</span>
+      </a>
+      <a class="card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=316597299&ext_id=58hs1f&utm_source=youtube_long_form_collection">
+        <img loading="lazy" src="https://i.ibb.co/fd1xK045/file-0000000026909211a2fc965b491f72fa-1.png" alt="Accessories"><div class="cn">Accessories (Bag, Watch)</div><span class="cta">Shop Now ›</span>
+      </a>
+      <a class="card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=542575989&ext_id=8z1ab9&utm_source=youtube_long_form_collection">
+        <img loading="lazy" src="https://i.ibb.co/dscDFfSt/file-0000000004bc9211a19df5b27810d9f0-1.png" alt="Saree"><div class="cn">Saree</div><span class="cta">Shop Now ›</span>
+      </a>
+      <a class="card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=1157787315&ext_id=j5beer&utm_source=youtube_long_form_collection">
+        <img loading="lazy" src="https://i.ibb.co/XrpB4q50/file-00000000f6e892089d708bf09ee993ae-1.png" alt="Electronics"><div class="cn">Electronics</div><span class="cta">Shop Now ›</span>
+      </a>
+      <a class="card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=533995628&ext_id=8txdnw&utm_source=youtube_long_form_collection">
+        <img loading="lazy" src="https://i.ibb.co/5dY1Bk2/file-000000001de492119935ffe5199c163a-1.png" alt="Footwear"><div class="cn">Footwear</div><span class="cta">Shop Now ›</span>
+      </a>
+      <a class="card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=185323021&ext_id=32c45p&utm_source=youtube_long_form_collection">
+        <img loading="lazy" src="https://i.ibb.co/99PsxVyJ/file-00000000c52892118d407af02b51473c-1.png" alt="Kurti"><div class="cn">Kurti</div><span class="cta">Shop Now ›</span>
+      </a>
+    </div>
+    <a class="sl-btn" target="_blank" rel="noopener noreferrer" href="https://arwf.org/4/686ff1fe1916d0a1f41e4239d5a09e29">🎁 आज के स्पेशल बोनस ऑफर देखें ›</a>
+    <div class="nwrap">
+      <div class="nlbl">Sponsored</div>
+      <div id="container-d797edeb77af33b1f1bb5d9019d30eee"></div>
+    </div>
+  </div>
+</div>
+
+<div class="ad">
+  <script>atOptions={'key':'162f201fb861806fd5b0174a88c76faf','format':'iframe','height':50,'width':320,'params':{}};</script>
+  <script data-cfasync="false" src="https://bicea.org/22/162f201fb861806fd5b0174a88c76faf"></script>
+</div>
+
+<script>
+(function(){
+  var BASE='https://happynewyear-gray-three.vercel.app/';
+  var TARGET=new Date('2027-01-01T00:00:00').getTime();
+  var q=new URLSearchParams(location.search).get('name');q=q?q.trim():'';
+  var dn=document.getElementById('dname'),inp=document.getElementById('inp'),wa=document.getElementById('wa');
+  dn.textContent=q||'आपका नाम';if(q)inp.value=q;
+  function updWa(){
+    var n=inp.value.trim()||q;dn.textContent=n||'आपका नाम';
+    if(!n){wa.href='#';return;}
+    var msg='🚨 जल्दी देखो! 🚨\n\n'+n+' ने आपके लिए नव वर्ष 2027 का सरप्राइज भेजा है 🎁👇\n\nयहाँ क्लिक करें 👉 '+BASE+'?name='+encodeURIComponent(n);
+    wa.href='https://wa.me/?text='+encodeURIComponent(msg);
+  }
+  inp.addEventListener('input',updWa);
+  wa.addEventListener('click',function(e){if(!(inp.value.trim()||q)){e.preventDefault();inp.focus();inp.placeholder='पहले अपना नाम लिखें!';}});
+  updWa();
+
+  var store=document.getElementById('store'),adLoaded=false;
+  document.getElementById('shopBtn').addEventListener('click',function(){
+    store.scrollTop=0;store.classList.add('open');
+    if(!adLoaded){
+      adLoaded=true;
+      var sc=document.createElement('script');
+      sc.async=true;sc.setAttribute('data-cfasync','false');
+      sc.src='https://bicea.org/21/d797edeb77af33b1f1bb5d9019d30eee';
+      document.body.appendChild(sc);
+    }
+  });
+  document.getElementById('sback').addEventListener('click',function(){store.classList.remove('open');});
+
+  var box=document.getElementById('box'),ed=document.getElementById('d'),eh=document.getElementById('h'),em=document.getElementById('m'),es=document.getElementById('s');
+  function p(x){return x<10?'0'+x:''+x;}
+  function tick(){
+    var diff=TARGET-Date.now();
+    if(diff<=0){box.classList.add('done');clearInterval(tm);return;}
+    var t=Math.ceil(diff/1000);
+    ed.textContent=p(Math.floor(t/86400));eh.textContent=p(Math.floor(t%86400/3600));
+    em.textContent=p(Math.floor(t%3600/60));es.textContent=p(t%60);
+  }
+  tick();var tm=setInterval(tick,1000);
+})();
+</script>
+<script data-cfasync="false" src="https://afders.org/1/8a128d247314bfd6f21fadb307d51b70"></script>
+</body>
+</html>
