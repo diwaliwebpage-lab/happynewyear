@@ -12,14 +12,11 @@
   <meta property="og:image" content="https://i.ibb.co/4wWqmQR3/IMG-20261231-141931-ezgif-com-compress-jpg.jpg" />
   <!-- END WHATSAPP THUMBNAIL SETTINGS -->
 
-  <!-- Preload key main-page images behind the Gift Curtain -->
-  <link rel="preload" as="image" href="https://i.ibb.co/236mJH4n/Pix-Verse-Pixverse-v7-flash-Image-Text-480-P-Con1-ezgif-com-optimize.gif">
+  <!-- Lightweight image preloads (no heavy GIFs for instant mobile load) -->
   <link rel="preload" as="image" href="https://i.ibb.co/Y7J5FwcN/file-000000006c749212bd5cf4a7af0c9520-removebg.png">
   <link rel="preload" as="image" href="https://i.ibb.co/vvK5GgJ1/file-00000000f3e892119002872b973e6c50-removebg.png">
   <link rel="preload" as="image" href="https://i.ibb.co/Qjffqtwq/file-000000002bc892118790b4712586f711.png">
   <link rel="preload" as="image" href="https://i.ibb.co/VWLntLJb/file-00000000af548211bd75b445daf5fcc9-removebg-preview-removebg.png">
-  <link rel="preload" as="image" href="https://i.ibb.co/PZ13mNHk/file-00000000a42492119651697bb472c897-removebg.png">
-  <link rel="preload" as="image" href="https://i.ibb.co/PZXHy76T/file-00000000f53c92119461e2e7a6b0c8cb-removebg.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,33 +50,86 @@
       color: #fff;
     }
 
-    /* Layer 1: Midnight navy fallback background while GIF loads */
-    #bg-fallback {
+    /* Layer 1: Fast GPU-accelerated Animated RGB Gradient Background */
+    #rgb-bg {
       position: fixed;
       top: 0; right: 0; bottom: 0; left: 0;
       z-index: 0;
-      background: radial-gradient(circle at 50% 30%, #1a2159 0%, #090d2b 58%, #02030e 100%);
-    }
-
-    /* Layer 2: Background GIF */
-    #bg-gif {
-      position: fixed;
-      top: 0; left: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      z-index: 1;
+      background: linear-gradient(125deg, #1b0042, #ff006e, #3a0ca3, #00b4d8, #7209b7, #f72585, #0a0b2e);
+      background-size: 360% 360%;
+      animation: rgbFlow 12s ease infinite;
       pointer-events: none;
     }
 
-    /* Layer 3: Subtle vignette so banner, card & buttons pop clearly */
+    @keyframes rgbFlow {
+      0%   { background-position: 0% 50%; }
+      25%  { background-position: 50% 100%; }
+      50%  { background-position: 100% 50%; }
+      75%  { background-position: 50% 0%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Layer 2: Soft Floating RGB Glow Orbs (pure CSS, zero GIFs) */
+    .rgb-orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(55px);
+      opacity: 0.45;
+      z-index: 1;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    .orb-1 {
+      width: 240px;
+      height: 240px;
+      top: -40px;
+      left: -60px;
+      background: #ff0080;
+      animation: orbFloat1 9s ease-in-out infinite alternate;
+    }
+
+    .orb-2 {
+      width: 260px;
+      height: 260px;
+      bottom: 80px;
+      right: -70px;
+      background: #00e5ff;
+      animation: orbFloat2 11s ease-in-out infinite alternate;
+    }
+
+    .orb-3 {
+      width: 200px;
+      height: 200px;
+      top: 38%;
+      left: 28%;
+      background: #ffd700;
+      opacity: 0.24;
+      animation: orbFloat3 8s ease-in-out infinite alternate;
+    }
+
+    @keyframes orbFloat1 {
+      0%   { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(90px, 110px, 0) scale(1.22); }
+    }
+
+    @keyframes orbFloat2 {
+      0%   { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(-95px, -120px, 0) scale(1.18); }
+    }
+
+    @keyframes orbFloat3 {
+      0%   { transform: translate3d(-30px, 20px, 0) scale(0.9); }
+      100% { transform: translate3d(35px, -40px, 0) scale(1.25); }
+    }
+
+    /* Layer 3: Subtle dark vignette so golden text & buttons stay crystal clear */
     #bg-overlay {
       position: fixed;
       top: 0; right: 0; bottom: 0; left: 0;
       z-index: 2;
       pointer-events: none;
-      background: radial-gradient(circle at 50% 42%, rgba(4, 7, 26, 0.14) 0%, rgba(2, 3, 14, 0.54) 100%);
+      background: radial-gradient(circle at 50% 42%, rgba(8, 5, 24, 0.22) 0%, rgba(2, 2, 14, 0.62) 100%);
     }
 
     /* Layer 4: Slow-falling golden stars / confetti */
@@ -691,59 +741,4 @@
       transition: transform 0.16s ease;
     }
 
-    .cat-card:active {
-      transform: scale(0.96);
-    }
-
-    .cat-badge {
-      position: absolute;
-      top: 6px;
-      left: 6px;
-      z-index: 2;
-      padding: 2px 7px;
-      border-radius: 20px;
-      font-size: 9.5px;
-      font-weight: 800;
-      color: #fff;
-      background: linear-gradient(135deg, #ff006e 0%, #ff5e00 100%);
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
-    }
-
-    .cat-img-wrap {
-      width: 100%;
-      background: #160424;
-      overflow: hidden;
-    }
-
-    .cat-img-wrap img {
-      display: block;
-      width: 100%;
-      height: auto;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-    }
-
-    .cat-info {
-      padding: 7px 6px 8px;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .cat-name {
-      font-size: 13px;
-      font-weight: 800;
-      color: #ffffff;
-      line-height: 1.25;
-      margin-bottom: 6px;
-    }
-
-    .cat-cta {
-      display: inline-block;
-      width: 92%;
-      padding: 5px 8px;
-      border-radius: 24px;
-      font-size: 12px;
-      font-weight: 800;
-      color: #240
+  
