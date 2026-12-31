@@ -1,0 +1,1704 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>✨ शुभ नव वर्ष 2027 ✨</title>
+
+  <!-- WHATSAPP THUMBNAIL SETTINGS -->
+  <meta property="og:title" content="आपके लिए नव वर्ष 2027 का सरप्राइज गिफ्ट! 🎁" />
+  <meta property="og:description" content="जल्दी से इस लिंक को ओपन करके अपना सीक्रेट गिफ्ट देखें..." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://i.ibb.co/vvK5GgJ1/file-00000000f3e892119002872b973e6c50-removebg.png" />
+  <!-- END WHATSAPP THUMBNAIL SETTINGS -->
+
+  <!-- Preload key main-page images behind the Gift Curtain -->
+  <link rel="preload" as="image" href="https://i.ibb.co/236mJH4n/Pix-Verse-Pixverse-v7-flash-Image-Text-480-P-Con1-ezgif-com-optimize.gif">
+  <link rel="preload" as="image" href="https://i.ibb.co/Y7J5FwcN/file-000000006c749212bd5cf4a7af0c9520-removebg.png">
+  <link rel="preload" as="image" href="https://i.ibb.co/vvK5GgJ1/file-00000000f3e892119002872b973e6c50-removebg.png">
+  <link rel="preload" as="image" href="https://i.ibb.co/zTT0c0X2/file-00000000c16c9211b9c173de40a2f8d5.png">
+  <link rel="preload" as="image" href="https://i.ibb.co/VWLntLJb/file-00000000af548211bd75b445daf5fcc9-removebg-preview-removebg.png">
+  <link rel="preload" as="image" href="https://i.ibb.co/PZ13mNHk/file-00000000a42492119651697bb472c897-removebg.png">
+  <link rel="preload" as="image" href="https://i.ibb.co/PZXHy76T/file-00000000f53c92119461e2e7a6b0c8cb-removebg.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Noto+Sans+Devanagari:wght@500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold: #ffd700;
+      --gold-light: #ffef99;
+      --orange: #ff8c00;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background: #04071a;
+      font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+      color: #fff;
+    }
+
+    /* Layer 1: Midnight navy fallback background while GIF loads */
+    #bg-fallback {
+      position: fixed;
+      top: 0; right: 0; bottom: 0; left: 0;
+      z-index: 0;
+      background: radial-gradient(circle at 50% 30%, #1a2159 0%, #090d2b 58%, #02030e 100%);
+    }
+
+    /* Layer 2: Background GIF */
+    #bg-gif {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Layer 3: Subtle vignette so banner, card & buttons pop clearly */
+    #bg-overlay {
+      position: fixed;
+      top: 0; right: 0; bottom: 0; left: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: radial-gradient(circle at 50% 42%, rgba(4, 7, 26, 0.14) 0%, rgba(2, 3, 14, 0.54) 100%);
+    }
+
+    /* Layer 4: Slow-falling golden stars / confetti */
+    #sparkles {
+      position: fixed;
+      top: 0; right: 0; bottom: 0; left: 0;
+      z-index: 3;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .sparkle-item {
+      position: absolute;
+      top: -10vh;
+      line-height: 1;
+      opacity: 0.85;
+      filter: drop-shadow(0 0 6px rgba(255, 215, 0, 0.7));
+      animation: fallSlow linear infinite;
+      will-change: transform;
+    }
+
+    @keyframes fallSlow {
+      0%   { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0; }
+      10%  { opacity: 0.9; }
+      30%  { transform: translate3d(var(--sway), 30vh, 0) rotate(calc(var(--spin) * 0.3)); }
+      65%  { transform: translate3d(calc(var(--sway) * -1), 65vh, 0) rotate(calc(var(--spin) * 0.65)); opacity: 0.85; }
+      100% { transform: translate3d(0, 118vh, 0) rotate(var(--spin)); opacity: 0; }
+    }
+
+    /* Layer 5: Interactive fireworks canvas */
+    #fireworks-canvas {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    /* Layer 6: Main Celebration Screen (64px bottom reserve for Adsterra) */
+    #celebration-screen {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      height: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 6px 12px 64px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    /* ===== TOP HERO (Happy New Year ribbon + Compact Clock / Transparent Reveal) ===== */
+    .top-hero-section {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .top-banner-wrap {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+
+    .top-banner-img {
+      display: block;
+      width: auto;
+      max-width: 90%;
+      height: 68px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 12px rgba(255, 200, 0, 0.55));
+      animation: bannerFloat 3s ease-in-out infinite;
+    }
+
+    @keyframes bannerFloat {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50%      { transform: translateY(-2px) scale(1.02); }
+    }
+
+    /* Compact Clock Box (dark box during 5s countdown) */
+    .main-image-card {
+      position: relative;
+      width: 278px;
+      max-width: 86%;
+      height: 152px;
+      flex-shrink: 0;
+      border-radius: 16px;
+      padding: 3px;
+      background: linear-gradient(135deg, #fff099 0%, #ffb700 35%, #ff5e00 65%, #ffd700 100%);
+      box-shadow:
+        0 0 22px rgba(255, 200, 0, 0.42),
+        0 10px 26px rgba(0, 0, 0, 0.6);
+      animation: framePulse 3s ease-in-out infinite;
+      transition: background 0.5s ease, box-shadow 0.5s ease, padding 0.4s ease;
+    }
+
+    /* After 5 seconds: NO dark box, NO border, NO background! Transparent PNG floats cleanly */
+    .main-image-card.celebrating {
+      padding: 0;
+      background: transparent;
+      box-shadow: none;
+      animation: none;
+    }
+
+    @keyframes framePulse {
+      0%, 100% {
+        box-shadow: 0 0 18px rgba(255, 200, 0, 0.36), 0 8px 24px rgba(0, 0, 0, 0.55);
+      }
+      50% {
+        box-shadow: 0 0 30px rgba(255, 215, 0, 0.66), 0 10px 28px rgba(0, 0, 0, 0.62);
+      }
+    }
+
+    .main-image-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 13px;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 42%, #1d2261 0%, #090c29 68%, #040514 100%);
+      transition: background 0.5s ease;
+    }
+
+    .main-image-card.celebrating .main-image-inner {
+      background: transparent;
+      overflow: visible;
+    }
+
+    /* Compact 5-second clock INSIDE the dark box */
+    #countdown-inside {
+      position: absolute;
+      top: 0; right: 0; bottom: 0; left: 0;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    #countdown-inside.hidden {
+      opacity: 0;
+      transform: scale(0.9);
+      pointer-events: none;
+    }
+
+    .clock-top-row {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .analog-mini {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      margin-right: 10px;
+    }
+
+    .analog-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.55));
+    }
+
+    .year-block {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    .year-emblem {
+      font-family: 'Cinzel', 'Poppins', serif;
+      font-size: 30px;
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: 1.5px;
+      color: #ffd700;
+      background: linear-gradient(180deg, #fffbe0 0%, #ffd700 50%, #d48900 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 3px 10px rgba(255, 195, 0, 0.45));
+      animation: goldShimmer 3s ease-in-out infinite;
+    }
+
+    .year-sub {
+      margin-top: 2px;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #ffe885;
+      text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+    }
+
+    @keyframes goldShimmer {
+      0%, 100% { filter: drop-shadow(0 3px 10px rgba(255, 195, 0, 0.4)) brightness(1); }
+      50%      { filter: drop-shadow(0 3px 16px rgba(255, 215, 0, 0.85)) brightness(1.16); }
+    }
+
+    .clock-grid {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .time-box {
+      flex: 1;
+      margin: 0 3px;
+      padding: 4px 2px 3px;
+      border-radius: 8px;
+      background: linear-gradient(180deg, rgba(255, 215, 0, 0.16) 0%, rgba(10, 14, 42, 0.88) 100%);
+      border: 1px solid rgba(255, 215, 0, 0.44);
+      text-align: center;
+    }
+
+    .time-val {
+      display: block;
+      font-family: 'Poppins', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.05;
+      color: #fffdf0;
+      text-shadow: 0 0 8px rgba(255, 215, 0, 0.65);
+      transition: transform 0.18s ease;
+    }
+
+    .time-val.tick {
+      transform: scale(1.16);
+      color: var(--gold);
+    }
+
+    .time-label {
+      display: block;
+      margin-top: 1px;
+      font-size: 9.5px;
+      font-weight: 600;
+      color: rgba(255, 235, 145, 0.92);
+    }
+
+    /* Happy New Year transparent PNG revealed after 5 seconds (NO background box!) */
+    #newyear-reveal-img {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      object-fit: contain;
+      object-position: center;
+      opacity: 0;
+      transform: scale(0.72);
+      filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.8));
+      transition: opacity 0.6s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    #newyear-reveal-img.active {
+      opacity: 1;
+      transform: scale(1.06);
+      animation: revealFloat 3s ease-in-out infinite 0.7s;
+    }
+
+    @keyframes revealFloat {
+      0%, 100% { transform: scale(1.06) translateY(0); }
+      50%      { transform: scale(1.1) translateY(-3px); }
+    }
+
+    /* Tiny corner replay icon (TEST_MODE only) */
+    #replay-btn {
+      position: absolute;
+      top: 2px;
+      right: 2px;
+      z-index: 6;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 215, 0, 0.7);
+      background: rgba(6, 10, 32, 0.72);
+      color: #ffe885;
+      font-size: 13px;
+      line-height: 1;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      pointer-events: auto;
+    }
+
+    #replay-btn.visible {
+      display: flex;
+    }
+
+    /* ===== BOTTOM STACK (BIGGER Meesho Shopping & WhatsApp buttons!) ===== */
+    .bottom-stack {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      pointer-events: auto;
+    }
+
+    .greeting-box {
+      width: 100%;
+      padding: 6px 10px;
+      margin-bottom: 6px;
+      border-radius: 12px;
+      background: rgba(6, 10, 32, 0.76);
+      border: 1.5px solid var(--gold);
+      text-align: center;
+      box-shadow: 0 0 12px rgba(255, 215, 0, 0.25);
+    }
+
+    .greeting-text {
+      font-size: 15px;
+      line-height: 1.32;
+      font-weight: 700;
+      color: #fffdf5;
+      word-wrap: break-word;
+    }
+
+    #display-name {
+      display: inline-block;
+      font-weight: 800;
+      color: var(--gold);
+      text-shadow: 0 0 10px rgba(255, 215, 0, 0.75);
+      animation: nameGlow 2.6s ease-in-out infinite;
+    }
+
+    @keyframes nameGlow {
+      0%, 100% { color: #ffd700; text-shadow: 0 0 8px rgba(255, 215, 0, 0.6); }
+      50%      { color: #fff7bd; text-shadow: 0 0 16px rgba(255, 215, 0, 0.95); }
+    }
+
+    .controls-section {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      background: rgba(6, 10, 32, 0.76);
+      padding: 8px 10px;
+      border-radius: 12px;
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 0 12px rgba(255, 215, 0, 0.24);
+    }
+
+    .neon-input {
+      width: 100%;
+      background: rgba(18, 8, 30, 0.9);
+      color: #ffe885;
+      border: 1.5px solid var(--orange);
+      border-radius: 8px;
+      padding: 7px 10px;
+      margin-bottom: 6px;
+      font-size: 16px;
+      font-weight: 700;
+      text-align: center;
+      outline: none;
+      user-select: text;
+      -webkit-user-select: text;
+      caret-color: #ffffff;
+      font-family: inherit;
+    }
+
+    .neon-input::placeholder {
+      color: rgba(255, 232, 165, 0.72);
+      font-weight: 500;
+    }
+
+    .neon-input:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.65);
+    }
+
+    /* Bigger Meesho Shopping button (opens the 8-category Meesho Store!) */
+    .gift-img-btn {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      margin-bottom: 6px;
+      overflow: hidden;
+      border-radius: 14px;
+      border: none;
+      background: none;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .gift-img-btn img {
+      display: block;
+      width: auto;
+      max-width: 96%;
+      height: 82px;
+      object-fit: contain;
+      pointer-events: none;
+    }
+
+    .gift-img-btn .shine {
+      position: absolute;
+      top: 0;
+      left: -60%;
+      width: 40%;
+      height: 100%;
+      background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0.52) 50%, transparent 100%);
+      transform: skewX(-20deg);
+      animation: shineSweep 3.2s infinite ease-in-out;
+      pointer-events: none;
+    }
+
+    @keyframes shineSweep {
+      0%, 55% { left: -60%; }
+      100%    { left: 130%; }
+    }
+
+    .gift-img-btn.flash img {
+      animation: tapFlash 0.35s ease-out;
+    }
+
+    @keyframes tapFlash {
+      0%   { filter: brightness(1);   transform: scale(1); }
+      40%  { filter: brightness(2.0); transform: scale(1.05); }
+      100% { filter: brightness(1);   transform: scale(1); }
+    }
+
+    /* Bigger WhatsApp button */
+    .wa-img-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      text-decoration: none;
+    }
+
+    .wa-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 96%;
+      line-height: 0;
+    }
+
+    .wa-wrap img {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      height: 68px;
+      object-fit: contain;
+      pointer-events: none;
+      animation: waGlow 3s infinite ease-in-out, waBounce 2.8s infinite ease-in-out;
+    }
+
+    @keyframes waGlow {
+      0%, 100% { filter: drop-shadow(0 0 3px rgba(37, 211, 102, 0.32)); }
+      50%      { filter: drop-shadow(0 0 12px rgba(37, 211, 102, 0.88)); }
+    }
+
+    @keyframes waBounce {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50%      { transform: translateY(-2px) scale(1.025); }
+    }
+
+    .wa-clip {
+      position: absolute;
+      top: 0; right: 0; bottom: 0; left: 0;
+      overflow: hidden;
+      border-radius: 40px;
+      pointer-events: none;
+    }
+
+    .wa-clip .wa-shine {
+      position: absolute;
+      top: 0;
+      left: -60%;
+      width: 35%;
+      height: 100%;
+      background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0.3) 50%, transparent 100%);
+      transform: skewX(-20deg);
+      animation: waShine 3s infinite ease-in-out;
+    }
+
+    @keyframes waShine {
+      0%, 60% { left: -60%; }
+      100%    { left: 130%; }
+    }
+
+    .wa-ripple {
+      position: absolute;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      margin: -10px 0 0 -10px;
+      background: rgba(255, 255, 255, 0.55);
+      transform: scale(0);
+      animation: waRipple 0.6s ease-out forwards;
+      pointer-events: none;
+    }
+
+    @keyframes waRipple {
+      to { transform: scale(18); opacity: 0; }
+    }
+
+    /* Fixed Bottom Adsterra Slot */
+    .adsterra-bottom-slot {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 60px;
+      text-align: center;
+      z-index: 90;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* ===== MEESHO NEW YEAR 2027 FULL-SCREEN STORE OVERLAY ===== */
+    #meesho-store {
+      position: fixed;
+      top: 0; right: 0; bottom: 0; left: 0;
+      z-index: 200;
+      background: radial-gradient(circle at 50% 10%, #4b1068 0%, #230638 48%, #0e021b 100%);
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(24px);
+      transition: opacity 0.32s ease, transform 0.32s ease, visibility 0.32s ease;
+    }
+
+    #meesho-store.open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .store-inner {
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 10px 10px 76px 10px;
+    }
+
+    .store-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 10px;
+      margin: -10px -10px 10px -10px;
+      background: rgba(24, 5, 40, 0.92);
+      border-bottom: 1.5px solid rgba(255, 215, 0, 0.45);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+    }
+
+    .store-back-btn {
+      border: 1.5px solid rgba(255, 215, 0, 0.72);
+      background: rgba(110, 20, 130, 0.75);
+      color: #fff6c2;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+
+    .store-top-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #ffd700;
+      text-shadow: 0 0 10px rgba(255, 200, 0, 0.55);
+    }
+
+    .store-top-spacer {
+      width: 58px;
+    }
+
+    .store-hero-banner {
+      width: 100%;
+      margin-bottom: 12px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid #ffd700;
+      box-shadow: 0 0 20px rgba(255, 180, 0, 0.4);
+      background: #1a042b;
+    }
+
+    .store-hero-banner img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .store-section-label {
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffe885;
+      margin-bottom: 10px;
+      text-shadow: 0 0 8px rgba(255, 215, 0, 0.45);
+    }
+
+    /* 2-column × 4-row grid (HopWeb-safe flexbox wrap!) */
+    .store-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .cat-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      width: 48.6%;
+      margin-bottom: 12px;
+      border-radius: 14px;
+      overflow: hidden;
+      text-decoration: none;
+      background: linear-gradient(180deg, #3b0d54 0%, #1c042c 100%);
+      border: 2px solid #ffd700;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55), 0 0 12px rgba(255, 180, 0, 0.28);
+      transition: transform 0.16s ease;
+    }
+
+    .cat-card:active {
+      transform: scale(0.96);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      z-index: 2;
+      padding: 2px 7px;
+      border-radius: 20px;
+      font-size: 9.5px;
+      font-weight: 800;
+      color: #fff;
+      background: linear-gradient(135deg, #ff006e 0%, #ff5e00 100%);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    }
+
+    .cat-img-wrap {
+      width: 100%;
+      background: #160424;
+      overflow: hidden;
+    }
+
+    .cat-img-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .cat-info {
+      padding: 7px 6px 8px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .cat-name {
+      font-size: 13px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+
+    .cat-cta {
+      display: inline-block;
+      width: 92%;
+      padding: 5px 8px;
+      border-radius: 24px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #240d00;
+      background: linear-gradient(135deg, #fff099 0%, #ffd700 45%, #ff9d00 100%);
+      box-shadow: 0 2px 10px rgba(255, 200, 0, 0.45);
+    }
+
+    .store-footer-note {
+      text-align: center;
+      font-size: 11px;
+      color: rgba(255, 232, 175, 0.72);
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* ===== TAP-TO-OPEN GIFT CURTAIN (Slightly bigger Gift + Bigger Click Button) ===== */
+    #gift-curtain {
+      position: fixed;
+      top: 0; right: 0; bottom: 0; left: 0;
+      z-index: 999;
+      background: radial-gradient(circle at 50% 38%, #201259 0%, #0a0b2e 55%, #02030e 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 16px;
+      text-align: center;
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    #gift-curtain.opened {
+      opacity: 0;
+      transform: scale(1.06);
+      pointer-events: none;
+    }
+
+    .curtain-top-img {
+      display: block;
+      width: auto;
+      max-width: 88%;
+      height: 140px;
+      object-fit: contain;
+      margin-bottom: 6px;
+      filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.72));
+      animation: bannerFloat 3s ease-in-out infinite;
+    }
+
+    .curtain-sender-line {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--gold-light);
+      text-shadow: 0 0 10px rgba(255, 215, 0, 0.55);
+      min-height: 20px;
+      margin-bottom: 4px;
+    }
+
+    .curtain-sender-line span {
+      color: #ffd700;
+      font-weight: 800;
+    }
+
+    #open-gift-btn {
+      border: none;
+      background: none;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 4px;
+      margin-bottom: 10px;
+    }
+
+    .curtain-gift-img {
+      display: block;
+      width: auto;
+      max-width: 72%;
+      height: 215px;
+      object-fit: contain;
+      margin-bottom: 8px;
+      filter: drop-shadow(0 0 24px rgba(255, 200, 0, 0.76));
+      animation: giftWiggle 2s ease-in-out infinite;
+    }
+
+    @keyframes giftWiggle {
+      0%, 100% { transform: scale(1) rotate(0deg); }
+      20%      { transform: scale(1.06) rotate(-5deg); }
+      40%      { transform: scale(1.06) rotate(5deg); }
+      60%      { transform: scale(1.03) rotate(-2deg); }
+      80%      { transform: scale(1) rotate(0deg); }
+    }
+
+    .curtain-click-img {
+      display: block;
+      width: auto;
+      max-width: 84%;
+      height: 88px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 16px rgba(255, 200, 0, 0.7));
+      animation: ctaPulse 1.9s ease-in-out infinite;
+    }
+
+    @keyframes ctaPulse {
+      0%, 100% { transform: scale(1); }
+      50%      { transform: scale(1.06); }
+    }
+
+    .curtain-status {
+      font-size: 13px;
+      font-weight: 600;
+      color: rgba(255, 238, 175, 0.86);
+      min-height: 20px;
+      margin-top: 8px;
+    }
+
+    .load-bar-wrap {
+      width: 220px;
+      max-width: 72%;
+      height: 6px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+    }
+
+    .load-bar-fill {
+      height: 100%;
+      width: 14%;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #ff8c00, #ffd700, #fff4b0);
+      transition: width 0.35s ease;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Layers -->
+  <div id="bg-fallback"></div>
+  <img id="bg-gif" src="https://i.ibb.co/236mJH4n/Pix-Verse-Pixverse-v7-flash-Image-Text-480-P-Con1-ezgif-com-optimize.gif" alt="" />
+  <div id="bg-overlay"></div>
+  <div id="sparkles"></div>
+  <canvas id="fireworks-canvas"></canvas>
+
+  <!-- Main Celebration Screen -->
+  <main id="celebration-screen">
+    <div class="top-hero-section">
+      <!-- Happy New Year ribbon above the clock -->
+      <div class="top-banner-wrap">
+        <img
+          id="top-banner-img"
+          class="top-banner-img"
+          src="https://i.ibb.co/Y7J5FwcN/file-000000006c749212bd5cf4a7af0c9520-removebg.png"
+          alt="शुभ नव वर्ष 2027"
+        />
+      </div>
+
+      <!-- Compact Clock Box (dark box during 5s -> NO box/background when Happy New Year appears!) -->
+      <div id="main-card" class="main-image-card">
+        <div class="main-image-inner">
+
+          <div id="countdown-inside">
+            <div class="clock-top-row">
+              <div class="analog-mini">
+                <svg class="analog-svg" viewBox="0 0 160 160" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="goldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#fff4b0" />
+                      <stop offset="50%" stop-color="#ffb700" />
+                      <stop offset="100%" stop-color="#ff6a00" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="80" cy="80" r="68" fill="rgba(6,10,36,0.75)" stroke="url(#goldRing)" stroke-width="5" />
+                  <circle cx="80" cy="80" r="59" fill="none" stroke="rgba(255,215,0,0.32)" stroke-width="1.5" stroke-dasharray="3 5" />
+                  <g stroke="#ffd700" stroke-width="3" stroke-linecap="round">
+                    <line x1="80" y1="18" x2="80" y2="29" />
+                    <line x1="80" y1="131" x2="80" y2="142" />
+                    <line x1="18" y1="80" x2="29" y2="80" />
+                    <line x1="131" y1="80" x2="142" y2="80" />
+                  </g>
+                  <line id="hand-hour" x1="80" y1="80" x2="80" y2="48" stroke="#fff3b0" stroke-width="5" stroke-linecap="round" />
+                  <line id="hand-minute" x1="80" y1="80" x2="80" y2="33" stroke="#ffd700" stroke-width="3.5" stroke-linecap="round" />
+                  <line id="hand-second" x1="80" y1="86" x2="80" y2="25" stroke="#ff5e3a" stroke-width="2.2" stroke-linecap="round" />
+                  <circle cx="80" cy="80" r="5.5" fill="#ffd700" />
+                </svg>
+              </div>
+              <div class="year-block">
+                <div class="year-emblem">2027</div>
+                <div id="clock-badge" class="year-sub">⏳ टेस्ट: 5 सेकंड बाद</div>
+              </div>
+            </div>
+
+            <div class="clock-grid">
+              <div class="time-box">
+                <span id="val-days" class="time-val">00</span>
+                <span class="time-label">दिन</span>
+              </div>
+              <div class="time-box">
+                <span id="val-hours" class="time-val">00</span>
+                <span class="time-label">घंटे</span>
+              </div>
+              <div class="time-box">
+                <span id="val-mins" class="time-val">00</span>
+                <span class="time-label">मिनट</span>
+              </div>
+              <div class="time-box">
+                <span id="val-secs" class="time-val">05</span>
+                <span class="time-label">सेकंड</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- After 5 seconds: floats cleanly with NO background box -->
+          <img
+            id="newyear-reveal-img"
+            src="https://i.ibb.co/vvK5GgJ1/file-00000000f3e892119002872b973e6c50-removebg.png"
+            alt="Happy New Year 2027"
+          />
+
+          <!-- Tiny replay icon (TEST_MODE only) -->
+          <button id="replay-btn" type="button" title="फिर से 5 सेकंड टेस्ट देखें" aria-label="फिर से 5 सेकंड टेस्ट देखें">↻</button>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Stack: Greeting + Name Input + Meesho Shopping & WhatsApp Buttons -->
+    <div class="bottom-stack">
+      <div class="greeting-box">
+        <p class="greeting-text">
+          <span id="display-name">आपका नाम</span> की ओर से:<br />
+          आपको नव वर्ष 2027 की हार्दिक शुभकामनाएं! ❤️
+        </p>
+      </div>
+
+      <div class="controls-section">
+        <input
+          type="text"
+          id="name-input"
+          class="neon-input"
+          placeholder="यहाँ अपना नाम लिखें"
+          maxlength="40"
+          autocomplete="off"
+        />
+
+        <!-- New Meesho Shopping Button -> opens 8-category Meesho Store popup -->
+        <button type="button" id="gift-btn" class="gift-img-btn" aria-label="Meesho New Year 2027 शॉपिंग ऑफर">
+          <img
+            id="shopping-img"
+            src="https://i.ibb.co/zTT0c0X2/file-00000000c16c9211b9c173de40a2f8d5.png"
+            alt="Meesho New Year 2027 Shopping"
+          />
+          <span class="shine"></span>
+        </button>
+
+        <!-- WhatsApp Share Button -->
+        <a href="#" target="_top" id="whatsapp-share-btn" class="wa-img-btn" aria-label="WhatsApp पर शेयर करें">
+          <span class="wa-wrap" id="wa-wrap">
+            <img
+              id="wa-img"
+              src="https://i.ibb.co/VWLntLJb/file-00000000af548211bd75b445daf5fcc9-removebg-preview-removebg.png"
+              alt="WhatsApp पर शेयर करें"
+            />
+            <span class="wa-clip" id="wa-clip"><span class="wa-shine"></span></span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== MEESHO NEW YEAR 2027 STORE OVERLAY (Winter Collections FIRST!) ===== -->
+  <section id="meesho-store" aria-label="Meesho New Year 2027 Offers">
+    <div class="store-inner">
+      <div class="store-topbar">
+        <button type="button" id="store-back-btn" class="store-back-btn">← वापस</button>
+        <div class="store-top-title">Meesho 2027 Deals</div>
+        <div class="store-top-spacer"></div>
+      </div>
+
+      <!-- Top Banner: Meesho Sale Upto 70% Off -->
+      <div class="store-hero-banner">
+        <img
+          src="https://i.ibb.co/Zkf4Fnc/file-00000000dad8921185b18c2a4d5cb7e3-1.png"
+          alt="Meesho Sale Upto 70% Off"
+        />
+      </div>
+
+      <div class="store-section-label">✨ अपनी पसंदीदा कैटेगरी चुनें ✨</div>
+
+      <div class="store-grid">
+        <!-- 1. Men Winter Collection (TOP ROW) -->
+        <a class="cat-card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=1080338720&ext_id=hv7eow&utm_source=youtube_long_form_collection">
+          <span class="cat-badge">❄️ Winter</span>
+          <div class="cat-img-wrap">
+            <img src="https://i.ibb.co/xq4FJVLF/file-00000000174c92118a3345e4b4b30fc7-1.png" alt="Men Winter Collection" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <div class="cat-name">Men Winter Collection</div>
+            <span class="cat-cta">Shop Now ›</span>
+          </div>
+        </a>
+
+        <!-- 2. Women Winter Collection (TOP ROW) -->
+        <a class="cat-card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=454954423&ext_id=7iv92v&utm_source=youtube_long_form_collection">
+          <span class="cat-badge">❄️ Winter</span>
+          <div class="cat-img-wrap">
+            <img src="https://i.ibb.co/tMdmgGcY/file-000000009cbc921197bcd74c64104741-1.png" alt="Women Winter Collection" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <div class="cat-name">Women Winter Collection</div>
+            <span class="cat-cta">Shop Now ›</span>
+          </div>
+        </a>
+
+        <!-- 3. Men Wear -->
+        <a class="cat-card" target="_blank" rel="noopener noreferrer" href="https://affiliate.meesho.com/collection/MTk4NTQ4MzE6Ojo6Ojpub3JtYWw=">
+          <div class="cat-img-wrap">
+            <img src="https://i.ibb.co/Ngjg1pRk/file-00000000c308920883c404e03d9f4750-1.png" alt="Men Wear" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <div class="cat-name">Men Wear</div>
+            <span class="cat-cta">Shop Now ›</span>
+          </div>
+        </a>
+
+        <!-- 4. Accessories (Bag, Watch) -->
+        <a class="cat-card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=316597299&ext_id=58hs1f&utm_source=youtube_long_form_collection">
+          <div class="cat-img-wrap">
+            <img src="https://i.ibb.co/fd1xK045/file-0000000026909211a2fc965b491f72fa-1.png" alt="Accessories (Bag, Watch)" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <div class="cat-name">Accessories (Bag, Watch)</div>
+            <span class="cat-cta">Shop Now ›</span>
+          </div>
+        </a>
+
+        <!-- 5. Saree -->
+        <a class="cat-card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=542575989&ext_id=8z1ab9&utm_source=youtube_long_form_collection">
+          <div class="cat-img-wrap">
+            <img src="https://i.ibb.co/dscDFfSt/file-0000000004bc9211a19df5b27810d9f0-1.png" alt="Saree" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <div class="cat-name">Saree</div>
+            <span class="cat-cta">Shop Now ›</span>
+          </div>
+        </a>
+
+        <!-- 6. Electronics -->
+        <a class="cat-card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=1157787315&ext_id=j5beer&utm_source=youtube_long_form_collection">
+          <div class="cat-img-wrap">
+            <img src="https://i.ibb.co/XrpB4q50/file-00000000f6e892089d708bf09ee993ae-1.png" alt="Electronics" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <div class="cat-name">Electronics</div>
+            <span class="cat-cta">Shop Now ›</span>
+          </div>
+        </a>
+
+        <!-- 7. Footwear -->
+        <a class="cat-card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=533995628&ext_id=8txdnw&utm_source=youtube_long_form_collection">
+          <div class="cat-img-wrap">
+            <img src="https://i.ibb.co/5dY1Bk2/file-000000001de492119935ffe5199c163a-1.png" alt="Footwear" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <div class="cat-name">Footwear</div>
+            <span class="cat-cta">Shop Now ›</span>
+          </div>
+        </a>
+
+        <!-- 8. Kurti -->
+        <a class="cat-card" target="_blank" rel="noopener noreferrer" href="https://www.meesho.com/af_invite/612722902:youtube_long_form_collection:19854831?p_id=185323021&ext_id=32c45p&utm_source=youtube_long_form_collection">
+          <div class="cat-img-wrap">
+            <img src="https://i.ibb.co/99PsxVyJ/file-00000000c52892118d407af02b51473c-1.png" alt="Kurti" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <div class="cat-name">Kurti</div>
+            <span class="cat-cta">Shop Now ›</span>
+          </div>
+        </a>
+      </div>
+
+      <p class="store-footer-note">Affiliate links • Final price aur offer Meesho par check karein</p>
+    </div>
+  </section>
+
+  <!-- Fixed Bottom Adsterra Slot -->
+  <div class="adsterra-bottom-slot">
+    <!-- ADSTERRA -->
+    <!-- PUT ADSTERRA BOTTOM BANNER HERE (MAX-WIDTH 468px) -->
+  </div>
+
+  <!-- Tap-to-Open Gift Curtain (Happy New Year Icon ABOVE Gift Icon) -->
+  <div id="gift-curtain">
+    <img
+      id="curtain-top-img"
+      class="curtain-top-img"
+      src="https://i.ibb.co/vvK5GgJ1/file-00000000f3e892119002872b973e6c50-removebg.png"
+      alt="Happy New Year 2027"
+    />
+
+    <div id="curtain-sender-line" class="curtain-sender-line"></div>
+
+    <button id="open-gift-btn" type="button" aria-label="गिफ्ट खोलने के लिए क्लिक करें">
+      <img
+        id="curtain-gift-img"
+        class="curtain-gift-img"
+        src="https://i.ibb.co/PZ13mNHk/file-00000000a42492119651697bb472c897-removebg.png"
+        alt="सीक्रेट गिफ्ट"
+      />
+      <img
+        id="curtain-click-img"
+        class="curtain-click-img"
+        src="https://i.ibb.co/PZXHy76T/file-00000000f53c92119461e2e7a6b0c8cb-removebg.png"
+        alt="यहाँ क्लिक करें"
+      />
+    </button>
+
+    <div class="load-bar-wrap">
+      <div id="load-bar-fill" class="load-bar-fill"></div>
+    </div>
+    <div id="curtain-status" class="curtain-status">गिफ्ट तैयार हो रहा है...</div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ============================================================
+         SETTINGS
+         TEST_MODE = true  -> open karne ke 5 second baad Happy New Year icon aayega
+         TEST_MODE = false -> 1 Jan 2027, 12:00 AM par aayega
+         ============================================================ */
+      const SHARE_BASE_URL = '';
+      const TEST_MODE = true;
+      const TEST_SECONDS = 5;
+      const REAL_TARGET_MS = new Date('2027-01-01T00:00:00').getTime();
+
+      const DEFAULT_NAME = 'आपका नाम';
+      const urlParams = new URLSearchParams(window.location.search);
+      const paramName = urlParams.get('name') ? urlParams.get('name').trim() : '';
+
+      /* ------------------------------------------------------------
+         1. PRELOAD TRACKER BEHIND GIFT CURTAIN
+         ------------------------------------------------------------ */
+      const trackedIds = [
+        'bg-gif',
+        'top-banner-img',
+        'newyear-reveal-img',
+        'shopping-img',
+        'wa-img',
+        'curtain-top-img',
+        'curtain-gift-img',
+        'curtain-click-img'
+      ];
+      const loadBarFill = document.getElementById('load-bar-fill');
+      const curtainStatus = document.getElementById('curtain-status');
+      const curtainSenderLine = document.getElementById('curtain-sender-line');
+      const giftCurtain = document.getElementById('gift-curtain');
+      const openGiftBtn = document.getElementById('open-gift-btn');
+
+      if (paramName) {
+        curtainSenderLine.innerHTML = '<span></span> ने आपके लिए सीक्रेट गिफ्ट भेजा है!';
+        curtainSenderLine.querySelector('span').textContent = paramName;
+      }
+
+      let loadedCount = 0;
+      const totalAssets = trackedIds.length;
+
+      function markAssetDone() {
+        loadedCount++;
+        const pct = Math.min(100, Math.round((loadedCount / totalAssets) * 100));
+        loadBarFill.style.width = Math.max(15, pct) + '%';
+        if (loadedCount >= totalAssets) {
+          curtainStatus.textContent = '✨ आपका गिफ्ट तैयार है! क्लिक करें ✨';
+        } else {
+          curtainStatus.textContent = 'गिफ्ट लोड हो रहा है... ' + pct + '%';
+        }
+      }
+
+      trackedIds.forEach(function (id) {
+        const el = document.getElementById(id);
+        if (!el) {
+          markAssetDone();
+          return;
+        }
+        if (el.complete) {
+          markAssetDone();
+        } else {
+          el.addEventListener('load', markAssetDone, { once: true });
+          el.addEventListener('error', markAssetDone, { once: true });
+        }
+      });
+
+      /* ------------------------------------------------------------
+         2. MEESHO STORE OVERLAY OPEN / CLOSE
+         ------------------------------------------------------------ */
+      const giftBtn = document.getElementById('gift-btn');
+      const meeshoStore = document.getElementById('meesho-store');
+      const storeBackBtn = document.getElementById('store-back-btn');
+
+      giftBtn.addEventListener('click', function () {
+        giftBtn.classList.remove('flash');
+        void giftBtn.offsetWidth;
+        giftBtn.classList.add('flash');
+        meeshoStore.scrollTop = 0;
+        meeshoStore.classList.add('open');
+      });
+
+      storeBackBtn.addEventListener('click', function () {
+        meeshoStore.classList.remove('open');
+      });
+
+      /* ------------------------------------------------------------
+         3. GREETING NAME & WHATSAPP SHARE
+         ------------------------------------------------------------ */
+      const displayNameEl = document.getElementById('display-name');
+      const nameInputEl = document.getElementById('name-input');
+      const whatsappBtn = document.getElementById('whatsapp-share-btn');
+      const waClip = document.getElementById('wa-clip');
+
+      displayNameEl.textContent = paramName || DEFAULT_NAME;
+      if (paramName) nameInputEl.value = paramName;
+
+      function buildShareMessage(finalName) {
+        let baseUrl;
+        if (SHARE_BASE_URL) {
+          baseUrl = SHARE_BASE_URL.split('?')[0].split('#')[0];
+        } else if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+          baseUrl = window.location.origin + window.location.pathname;
+        } else {
+          baseUrl = 'https://YOUR-WEBSITE-LINK/';
+        }
+        const shareUrl = baseUrl + '?name=' + encodeURIComponent(finalName);
+        return (
+          '🚨 जल्दी देखो! 🚨\n\n' +
+          finalName +
+          ' ने आपके लिए नव वर्ष 2027 का एक बहुत ही सीक्रेट गिफ्ट भेजा है 🎁👇\n\nयहाँ क्लिक करें 👉 ' +
+          shareUrl
+        );
+      }
+
+      function updateWhatsAppHref() {
+        const finalName = nameInputEl.value.trim() || paramName;
+        if (!finalName) {
+          whatsappBtn.href = '#';
+          whatsappBtn.dataset.fallback = '';
+          return '';
+        }
+        const msg = buildShareMessage(finalName);
+        whatsappBtn.href = 'whatsapp://send?text=' + encodeURIComponent(msg);
+        whatsappBtn.dataset.fallback = 'https://wa.me/?text=' + encodeURIComponent(msg);
+        return msg;
+      }
+
+      nameInputEl.addEventListener('input', function () {
+        const typed = nameInputEl.value.trim();
+        displayNameEl.textContent = typed || paramName || DEFAULT_NAME;
+        updateWhatsAppHref();
+      });
+
+      updateWhatsAppHref();
+
+      whatsappBtn.addEventListener('click', function (e) {
+        const finalName = nameInputEl.value.trim() || paramName;
+        if (!finalName) {
+          e.preventDefault();
+          nameInputEl.focus();
+          nameInputEl.placeholder = 'पहले यहाँ अपना नाम लिखें!';
+          return;
+        }
+
+        const rect = waClip.getBoundingClientRect();
+        const ripple = document.createElement('span');
+        ripple.className = 'wa-ripple';
+        ripple.style.left = (e.clientX - rect.left) + 'px';
+        ripple.style.top = (e.clientY - rect.top) + 'px';
+        waClip.appendChild(ripple);
+        setTimeout(function () { ripple.remove(); }, 650);
+
+        const fallbackUrl = whatsappBtn.dataset.fallback;
+        if (fallbackUrl) {
+          setTimeout(function () {
+            if (!document.hidden) {
+              window.open(fallbackUrl, '_blank', 'noopener');
+            }
+          }, 1200);
+        }
+      });
+
+      /* ------------------------------------------------------------
+         4. SLOW-FALLING STARS & CONFETTI
+         ------------------------------------------------------------ */
+      const sparklesContainer = document.getElementById('sparkles');
+      const icons = ['✨', '✦', '★', '🎉', '⭐', '•'];
+      for (let i = 0; i < 14; i++) {
+        const el = document.createElement('span');
+        el.className = 'sparkle-item';
+        el.textContent = icons[i % icons.length];
+        el.style.left = Math.random() * 94 + 3 + '%';
+        el.style.fontSize = (Math.random() * 12 + 10) + 'px';
+        el.style.color = i % 2 === 0 ? '#ffd700' : '#ffffff';
+        el.style.setProperty('--sway', (Math.random() * 36 + 14) + 'px');
+        el.style.setProperty('--spin', (Math.random() > 0.5 ? 1 : -1) * (180 + Math.random() * 180) + 'deg');
+        el.style.animationDuration = (Math.random() * 8 + 10) + 's';
+        el.style.animationDelay = (-Math.random() * 16) + 's';
+        sparklesContainer.appendChild(el);
+      }
+
+      /* ------------------------------------------------------------
+         5. INTERACTIVE FIREWORKS CANVAS (Tap, Hold & Drag Anywhere)
+         ------------------------------------------------------------ */
+      const canvas = document.getElementById('fireworks-canvas');
+      const ctx = canvas.getContext('2d');
+
+      let width = window.innerWidth;
+      let height = window.innerHeight;
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      function resizeCanvas() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        canvas.style.width = width + 'px';
+        canvas.style.height = height + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      const PALETTES = [
+        ['#ffd700', '#ffeb73', '#ff9d00', '#ffffff'],
+        ['#ff4fd8', '#ff85e4', '#ffd700', '#ffffff'],
+        ['#00e5ff', '#7af2ff', '#4d7cff', '#ffffff'],
+        ['#ff5e3a', '#ffbe0b', '#ff006e', '#ffffff'],
+        ['#a8ff78', '#ffd700', '#00f5d4', '#ffffff']
+      ];
+
+      const particles = [];
+      const rings = [];
+      const MAX_PARTICLES = 560;
+
+      function pickColor(palette) {
+        return palette[Math.floor(Math.random() * palette.length)];
+      }
+
+      function spawnBurst(x, y, count) {
+        const palette = PALETTES[Math.floor(Math.random() * PALETTES.length)];
+        const burstCount = count || 40;
+
+        rings.push({
+          x: x,
+          y: y,
+          radius: 4,
+          maxRadius: 56 + Math.random() * 26,
+          alpha: 0.75,
+          color: palette[0]
+        });
+
+        for (let i = 0; i < burstCount; i++) {
+          if (particles.length >= MAX_PARTICLES) particles.shift();
+          const angle = (Math.PI * 2 * i) / burstCount + (Math.random() - 0.5) * 0.22;
+          const speed = Math.random() * 4.6 + 1.4;
+          particles.push({
+            x: x,
+            y: y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            size: Math.random() * 2.5 + 1.2,
+            alpha: 1,
+            decay: Math.random() * 0.016 + 0.011,
+            gravity: 0.065,
+            friction: 0.972,
+            color: pickColor(palette),
+            twinkle: Math.random() > 0.45
+          });
+        }
+      }
+
+      function spawnSparks(x, y, count) {
+        const palette = PALETTES[Math.floor(Math.random() * PALETTES.length)];
+        for (let i = 0; i < count; i++) {
+          if (particles.length >= MAX_PARTICLES) particles.shift();
+          const angle = Math.random() * Math.PI * 2;
+          const speed = Math.random() * 3.0 + 0.6;
+          particles.push({
+            x: x,
+            y: y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 0.8,
+            size: Math.random() * 2.1 + 1.0,
+            alpha: 1,
+            decay: Math.random() * 0.025 + 0.02,
+            gravity: 0.08,
+            friction: 0.96,
+            color: pickColor(palette),
+            twinkle: true
+          });
+        }
+      }
+
+      function launchGrandCelebration() {
+        const spots = [
+          [width * 0.22, height * 0.22],
+          [width * 0.78, height * 0.22],
+          [width * 0.50, height * 0.14],
+          [width * 0.18, height * 0.48],
+          [width * 0.82, height * 0.48],
+          [width * 0.50, height * 0.34]
+        ];
+        spots.forEach(function (pt, idx) {
+          setTimeout(function () {
+            spawnBurst(pt[0], pt[1], 52);
+          }, idx * 200);
+        });
+      }
+
+      const activePointers = new Map();
+      let curtainOpened = false;
+
+      document.addEventListener('pointerdown', function (e) {
+        if (!curtainOpened || meeshoStore.classList.contains('open')) return;
+        if (e.target.closest('input, a, button')) return;
+        activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY, lastBurst: performance.now() });
+        spawnBurst(e.clientX, e.clientY, 44);
+      });
+
+      document.addEventListener('pointermove', function (e) {
+        if (!activePointers.has(e.pointerId)) return;
+        const ptr = activePointers.get(e.pointerId);
+        ptr.x = e.clientX;
+        ptr.y = e.clientY;
+        spawnSparks(ptr.x, ptr.y, 4);
+      });
+
+      function endPointer(e) {
+        activePointers.delete(e.pointerId);
+      }
+      document.addEventListener('pointerup', endPointer);
+      document.addEventListener('pointercancel', endPointer);
+
+      /* ------------------------------------------------------------
+         6. COMPACT 5-SECOND COUNTDOWN CLOCK -> NO-BG HAPPY NEW YEAR REVEAL
+         ------------------------------------------------------------ */
+      const mainCard = document.getElementById('main-card');
+      const countdownInside = document.getElementById('countdown-inside');
+      const revealImg = document.getElementById('newyear-reveal-img');
+      const clockBadge = document.getElementById('clock-badge');
+      const replayBtn = document.getElementById('replay-btn');
+
+      const valDays = document.getElementById('val-days');
+      const valHours = document.getElementById('val-hours');
+      const valMins = document.getElementById('val-mins');
+      const valSecs = document.getElementById('val-secs');
+
+      const handHour = document.getElementById('hand-hour');
+      const handMinute = document.getElementById('hand-minute');
+      const handSecond = document.getElementById('hand-second');
+
+      let targetMs = REAL_TARGET_MS;
+      let countdownTimer = null;
+      let celebrated = false;
+      let lastSecondShown = -1;
+
+      clockBadge.textContent = TEST_MODE
+        ? '⏳ टेस्ट: 5 सेकंड बाद'
+        : '✨ आने ही वाला है ✨';
+
+      function pad(n) {
+        return String(Math.max(0, Math.floor(n))).padStart(2, '0');
+      }
+
+      function pulseEl(el) {
+        el.classList.remove('tick');
+        void el.offsetWidth;
+        el.classList.add('tick');
+        setTimeout(function () { el.classList.remove('tick'); }, 180);
+      }
+
+      function updateAnalogClock(remSec) {
+        const secAngle = ((60 - (remSec % 60)) % 60) * 6;
+        const minFrac = Math.min(remSec / 3600, 1);
+        const minAngle = -minFrac * 60;
+        const hourFrac = Math.min(remSec / 43200, 1);
+        const hourAngle = -hourFrac * 30;
+
+        handSecond.setAttribute('transform', 'rotate(' + secAngle + ' 80 80)');
+        handMinute.setAttribute('transform', 'rotate(' + minAngle + ' 80 80)');
+        handHour.setAttribute('transform', 'rotate(' + hourAngle + ' 80 80)');
+      }
+
+      function activateNewYearReveal() {
+        if (celebrated) return;
+        celebrated = true;
+        if (countdownTimer) clearInterval(countdownTimer);
+
+        countdownInside.classList.add('hidden');
+        mainCard.classList.add('celebrating');
+        revealImg.classList.add('active');
+        if (TEST_MODE) replayBtn.classList.add('visible');
+        launchGrandCelebration();
+      }
+
+      function startCountdown() {
+        celebrated = false;
+        lastSecondShown = -1;
+        targetMs = TEST_MODE ? (Date.now() + TEST_SECONDS * 1000) : REAL_TARGET_MS;
+
+        mainCard.classList.remove('celebrating');
+        revealImg.classList.remove('active');
+        countdownInside.classList.remove('hidden');
+        replayBtn.classList.remove('visible');
+
+        if (countdownTimer) clearInterval(countdownTimer);
+        updateCountdown();
+        countdownTimer = setInterval(updateCountdown, 200);
+      }
+
+      function updateCountdown() {
+        if (celebrated) return;
+        const diffMs = targetMs - Date.now();
+        if (diffMs <= 0) {
+          valDays.textContent = '00';
+          valHours.textContent = '00';
+          valMins.textContent = '00';
+          valSecs.textContent = '00';
+          updateAnalogClock(0);
+          activateNewYearReveal();
+          return;
+        }
+
+        const totalSec = Math.ceil(diffMs / 1000);
+        valDays.textContent = pad(Math.floor(totalSec / 86400));
+        valHours.textContent = pad(Math.floor((totalSec % 86400) / 3600));
+        valMins.textContent = pad(Math.floor((totalSec % 3600) / 60));
+        const secs = totalSec % 60;
+        valSecs.textContent = pad(secs);
+
+        if (secs !== lastSecondShown) {
+          lastSecondShown = secs;
+          pulseEl(valSecs);
+        }
+
+        updateAnalogClock(diffMs / 1000);
+      }
+
+      replayBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        startCountdown();
+      });
+
+      /* Open Gift Curtain -> start 5-second countdown + celebratory burst */
+      openGiftBtn.addEventListener('click', function () {
+        if (curtainOpened) return;
+        curtainOpened = true;
+        giftCurtain.classList.add('opened');
+        startCountdown();
+        launchGrandCelebration();
+      });
+
+      /* ------------------------------------------------------------
+         7. ANIMATION LOOP (Fireworks)
+         ------------------------------------------------------------ */
+      let nextAutoBurst = performance.now() + 900;
+
+      function animate(now) {
+        requestAnimationFrame(animate);
+        ctx.clearRect(0, 0, width, height);
+
+        if (curtainOpened && !meeshoStore.classList.contains('open') && now >= nextAutoBurst) {
+          const rx = width * (0.1 + Math.random() * 0.8);
+          const ry = height * (0.08 + Math.random() * 0.42);
+          spawnBurst(rx, ry, celebrated ? 44 : 30);
+          nextAutoBurst = now + (celebrated ? 850 + Math.random() * 650 : 2000 + Math.random() * 1400);
+        }
+
+        activePointers.forEach(function (ptr) {
+          spawnSparks(ptr.x, ptr.y, 2);
+          if (now - ptr.lastBurst > 360) {
+            spawnBurst(ptr.x, ptr.y, 30);
+            ptr.lastBurst = now;
+          }
+        });
+
+        for (let i = rings.length - 1; i >= 0; i--) {
+          const r = rings[i];
+          r.radius += (r.maxRadius - r.radius) * 0.14;
+          r.alpha -= 0.032;
+          if (r.alpha <= 0) {
+            rings.splice(i, 1);
+            continue;
+          }
+          ctx.save();
+          ctx.globalAlpha = r.alpha;
+          ctx.strokeStyle = r.color;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.arc(r.x, r.y, r.radius, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.restore();
+        }
+
+        ctx.save();
+        ctx.globalCompositeOperation = 'lighter';
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.vx *= p.friction;
+          p.vy *= p.friction;
+          p.vy += p.gravity;
+          p.x += p.vx;
+          p.y += p.vy;
+          p.alpha -= p.decay;
+
+          if (p.alpha <= 0) {
+            particles.splice(i, 1);
+            continue;
+          }
+
+          const flicker = p.twinkle ? (0.65 + Math.random() * 0.35) : 1;
+          ctx.globalAlpha = Math.max(0, p.alpha * flicker);
+          ctx.fillStyle = p.color;
+          ctx.shadowBlur = 10;
+          ctx.shadowColor = p.color;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+
+      requestAnimationFrame(animate);
+    })();
+  </script>
+</body>
+</html>
